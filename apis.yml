@@ -1,0 +1,29 @@
+aid: pactkept-com
+name: PactKept
+description: 'PactKept is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/pactkept-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://pactkept.com
+- type: Documentation
+  url: https://pactkept.com/developers.html
+x-submission-notes: 'Owner asks: list the public check API (GET /check); free beta, no key. OpenAPI https://pactkept.com/openapi.json,
+  open MCP https://pactkept.com/mcp/open'
+x-submission-probe: root 200, invented path 404, openapi.json 200 (3.1.0, 28 paths), llms.txt, MCP /mcp/open
+  initialize 200 keyless
